@@ -1,0 +1,26 @@
+{
+  "radiusBlocks": 5000,
+  "enableSpawn": true,
+  "enabledStructures": {
+    "VILLAGE": true,
+    "DESERT_PYRAMID": true,
+    "JUNGLE_TEMPLE": true,
+    "SWAMP_HUT": true,
+    "IGLOO": true,
+    "PILLAGER_OUTPOST": true,
+    "ANCIENT_CITY": true,
+    "TRAIL_RUINS": true,
+    "TRIAL_CHAMBERS": true,
+    "OCEAN_RUIN": true,
+    "SHIPWRECK": true,
+    "RUINED_PORTAL_OW": true,
+    "MONUMENT": true,
+    "MANSION": true,
+    "FORTRESS": true,
+    "BASTION": true,
+    "RUINED_PORTAL_NETHER": true,
+    "END_CITY": true,
+    "BURIED_TREASURE": true,
+    "STRONGHOLD": true
+  }
+}

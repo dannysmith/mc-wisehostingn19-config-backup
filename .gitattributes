@@ -1,0 +1,4 @@
+# Jars: track filenames only, never their contents (see README).
+# Requires the local filter, set up via:
+#   git config filter.jarstrip.clean 'cat >/dev/null; printf "jar stripped — real file lives only on a contributor disk\\n"'
+*.jar filter=jarstrip
